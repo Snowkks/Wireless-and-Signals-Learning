@@ -5,13 +5,22 @@ A learning journal in code: I'm learning wireless signal processing, and buildin
 
 ## Modules
 
-| # | Module | What it shows | Key idea | Status |
-|---|---|---|---|---|
-| 01 | **Phasor explorer** | A complex-number arrow spinning at frequency *f*, drawing its sine and cosine shadows in real time. Type a frequency to change the spin. | $z(t) = e^{j2\pi f t}$: a sine wave is the shadow of a spinning arrow | Done |
-| 02 | **Sampling explorer** | A real 5 Hz wave and the snapshots a computer takes of it. Type a sample rate and watch the samples follow the wave, vanish, or turn into a fake wave. | $x[n] = \sin(2\pi f\, n\, T_s)$, $T_s = 1/f_s$ | Done |
-| 03 | **Aliasing map** | Every frequency at once: which ones a given sample rate captures correctly, and which fold back as fake frequencies. | Nyquist: $f_s > 2f$; aliases fold at $f_s/2$ | Done |
-| 04 | **FFT explorer** | Three sine waves mixed into one messy signal, then separated again with the FFT. | $X[k] = \sum_n x[n]\,e^{-j2\pi kn/N}$ | Spectrum done, filtering in progress |
+The modules follow my learning syllabus of 13 sections and 82 topics, from math foundations to wireless security.
 
+| # | Section | What it covers | Status |
+|---|---|---|---|
+| 1 | Signals and systems | Sampling, aliasing, the frequency domain and the Fourier transform, decibels, convolution and filters | In progress |
+| 2 | Digital signal processing | Practical signal tools: spectrograms, smoothing, resampling, quantization and matched filters | Not started |
+| 3 | Communication basics | How a link works end to end: transmitter, channel and receiver, bandwidth, noise, error rates and capacity | Not started |
+| 4 | Digital modulation | How bits become radio waves: PSK and QAM, pulse shaping, synchronization, OFDM, spread spectrum and LoRa | Not started |
+| 5 | Wireless channel | What the air does to a signal: path loss, multipath fading, Doppler, and measuring the channel (CSI) | Not started |
+| 6 | Receiver techniques | How receivers recover data: detection, equalization, diversity and error-correcting codes | Not started |
+| 7 | Multiple antennas and access | How many devices and antennas share the air: TDMA, CDMA and OFDMA, Wi-Fi's CSMA/CA, MIMO and beamforming | Not started |
+| 8 | Standards and IoT radios | Real systems: Wi-Fi, Bluetooth, Zigbee, LoRa, cellular, and radio regulation in Japan | Not started |
+| 9 | Wireless networking | The layers above the radio: MAC protocols, throughput and latency, mesh networks, MQTT and CoAP | Not started |
+| 10 | Wireless security | Wi-Fi security and common attacks, then physical-layer security: channel-based keys and impostor detection | Not started |
+| 11 | Tools and skills | Python, MATLAB, Wireshark, software-defined radio, ESP32 CSI capture and Sionna | In progress |
+| 12 | Machine learning for wireless | Signal classification, channel prediction and TinyML on microcontrollers | Not started |
 
 ## Running it
 
