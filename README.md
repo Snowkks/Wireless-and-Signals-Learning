@@ -1,11 +1,11 @@
 # Wireless-and-Signals-Learning
 
-A learning journal in code: I'm learning wireless signal processing, and building a small interactive tool for every concept along the way.
+I'm learning wireless signal processing, and building a small interactive tool for every concept along the way.
 ---
 
 ## Modules
 
-The modules follow my learning syllabus of 13 sections and 82 topics, from math foundations to wireless security.
+The modules follow my learning of 13 sections.
 
 | # | Section | What it covers | Status |
 |---|---|---|---|
@@ -30,20 +30,6 @@ jupyter lab
 ```
 
 The interactive modules (text boxes and animation) use the live `%matplotlib widget` backend from `ipympl`. On GitHub the notebooks display as static pages, so the interactive parts only work when run locally.
-
----
-
-## Roadmap
-
-The modules follow a structured syllabus, from foundations to my target area:
-
-| Stage | Planned modules |
-|---|---|
-| **1. Foundations** | phasors ✓, sampling ✓, aliasing ✓, FFT ✓, decibels |
-| **2. Signals to radio** | filters, convolution and multipath echoes, modulation (BPSK/QPSK/QAM) with BER curves, pulse shaping, OFDM |
-| **3. The wireless channel** | Rayleigh fading and Doppler, channel estimation, CSI |
-| **4. Physical-layer security** | channel-based key generation, impostor (spoofing) detection, jamming detection, ML-based detectors |
-| **5. Hardware** | real CSI from ESP32 boards, keys from a real channel, an on-device (TinyML) detector |
 
 ---
 
