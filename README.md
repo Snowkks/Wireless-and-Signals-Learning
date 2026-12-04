@@ -3,6 +3,8 @@
 I'm learning wireless signal processing, and building a small interactive tool for every concept along the way.
 ---
 
+![Project Screenshot](Assets/phasor.gif)
+
 ## Modules
 
 The modules follow my learning of 13 sections.
