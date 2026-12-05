@@ -31,7 +31,7 @@ pip install numpy matplotlib ipympl jupyterlab
 jupyter lab
 ```
 
-The interactive modules (text boxes and animation) use the live `%matplotlib widget` backend from `ipympl`. On GitHub the notebooks display as static pages, so the interactive parts only work when run locally.
+Some interactive modules (text boxes and animation) use the live `%matplotlib widget` backend from `ipympl`. On GitHub the notebooks display as static pages, so the interactive parts only work when run locally.
 
 ---
 
