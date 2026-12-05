@@ -1,6 +1,6 @@
 # Wireless-and-Signals-Learning
 
-I'm learning wireless signal processing, and building a small interactive tool for every concept along the way.
+I'm learning wireless signal processing, and building a small visualized for concept along the way.
 ---
 
 ![Project Screenshot](Assets/phasor.gif)
