@@ -18,7 +18,7 @@ The modules follow my learning of 13 sections.
 | 5 | Wireless channel | What the air does to a signal: path loss, multipath fading, Doppler, and measuring the channel (CSI) | Not started |
 | 6 | Receiver techniques | How receivers recover data: detection, equalization, diversity and error-correcting codes | Not started |
 | 7 | Multiple antennas and access | How many devices and antennas share the air: TDMA, CDMA and OFDMA, Wi-Fi's CSMA/CA, MIMO and beamforming | Not started |
-| 8 | Standards and IoT radios | Real systems: Wi-Fi, Bluetooth, Zigbee, LoRa, cellular, and radio regulation in Japan | Not started |
+| 8 | Standards and IoT radios | Real systems: Wi-Fi, Bluetooth, Zigbee, LoRa, cellular, etc. | Not started |
 | 9 | Wireless networking | The layers above the radio: MAC protocols, throughput and latency, mesh networks, MQTT and CoAP | Not started |
 | 10 | Wireless security | Wi-Fi security and common attacks, then physical-layer security: channel-based keys and impostor detection | Not started |
 | 11 | Tools and skills | Python, MATLAB, Wireshark, software-defined radio, ESP32 CSI capture and Sionna | In progress |
