@@ -7,7 +7,7 @@ I'm learning wireless signal processing, and building a small visualized for con
 
 ## Modules
 
-The modules follow my learning of 13 sections.
+This project follows my learning journey in wireless signal processing. New modules will be added as I progress.
 
 | # | Section | What it covers | Status |
 |---|---|---|---|
