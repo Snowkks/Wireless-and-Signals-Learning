@@ -12,7 +12,7 @@ This project follows my learning journey in wireless signal processing. New modu
 | # | Section | What it covers | Status |
 |---|---|---|---|
 | 1 | Signals and systems | Sampling, aliasing, the frequency domain and the Fourier transform, decibels, convolution and filters | Finished |
-| 2 | Digital signal processing | Practical signal tools: spectrograms, smoothing, resampling, quantization and matched filters | in Progress |
+| 2 | Digital signal processing | Window functions, spectrograms, power spectral density, filter analysis, noise reduction, resampling, quantization, correlation and matched filters | in Progress |
 
 ## Running it
 
